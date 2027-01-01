@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- **`seed` takes a plain number** as well as a bigint. A number used to fail deep in the random generator with "Cannot mix
+  BigInt and other types". The same value gives the same audio either way, and a bigint seed gives what it did before.
+
 ## 1.0.0
 
 Initial release. Extracted from the Driftscape web app, where the DSP was
